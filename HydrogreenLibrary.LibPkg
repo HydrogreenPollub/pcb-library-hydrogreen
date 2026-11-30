@@ -321,6 +321,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ICVADJTA
 
+[GeneratedDocument1]
+DocumentPath=Connector-Library.cmp
+DItemRevisionGUID=
+
 [OutputGroup1]
 Name=Netlist Outputs
 Description=
